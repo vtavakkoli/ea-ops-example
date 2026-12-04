@@ -199,7 +199,7 @@ This reference architecture targets **EA-Ops 0.4.0**. The installation and CI wo
 ```bash
 git clone https://github.com/vtavakkoli/ea-ops-example.git
 cd ea-ops-example
-python -m pip install "git+https://github.com/vtavakkoli/ea-ops.git@64a5cebf0d4ff98a31cf14d3053db00f16dab4e5"
+python -m pip install "git+https://github.com/vtavakkoli/ea-ops.git@d1e26ffc4370c5a2f34e67e1eb8dadc543eb02cc"
 eaops validate .
 eaops summary .
 eaops impact . --id app.case-management
@@ -232,7 +232,7 @@ EA-Ops framework: https://github.com/vtavakkoli/ea-ops
 Apache License 2.0.
 
 
-## Research case-study evaluation
+## Reproducible research evaluation
 
 The `research/` directory turns Metroville into a controlled empirical case study for EA-Ops. Ten architecture-change scenarios are applied from declarative manifests, validated in GitHub Actions, and evaluated against an independent graph-traversal oracle.
 

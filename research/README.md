@@ -32,4 +32,4 @@ The canonical CI execution is `.github/workflows/scenario-evaluation.yml`.
 
 Preserved outputs are under `research/revision/`. The current workflow pins EA-Ops 0.4.0; the preserved revision outputs retain their original provenance. Update the pin deliberately when adopting subsequent changes.
 
-The associated preprint DOI is [10.48550/arXiv.2609.30593](https://doi.org/10.48550/arXiv.2609.30593). Evaluation by the City of Vienna (Wien Digital, MA 01) is planned future work; the current evidence remains the fictional Metroville case and implementation checks.
+The associated preprint DOI is [10.48550/arXiv.2609.30593](https://doi.org/10.48550/arXiv.2609.30593). The evidence concerns the fictional Metroville case and implementation checks, not a production organizational deployment.
