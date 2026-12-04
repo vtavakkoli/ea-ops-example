@@ -13,6 +13,7 @@ on:
     branches: [main]
     paths:
       - "research/**"
+      - ".github/workflows/scenario-evaluation.yml"
 
 permissions:
   contents: read
@@ -29,7 +30,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: vtavakkoli/ea-ops
-          ref: f6a598b48a06b47940438540e83a4ebe6a622546 # Compatible IEEE revision candidate
+          ref: 64a5cebf0d4ff98a31cf14d3053db00f16dab4e5 # EA-Ops 0.4.0
           path: _eaops
 
       - uses: actions/setup-python@v5
@@ -44,6 +45,9 @@ jobs:
 
       - name: Install EA-Ops
         run: python -m pip install -e ./_eaops
+
+      - name: Verify EA-Ops version
+        run: python -c "from importlib.metadata import version; import eaops; assert version('ea-ops') == eaops.__version__ == '0.4.0'"
 
       - name: Run controlled architecture-change scenarios
         run: |

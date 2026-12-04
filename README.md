@@ -194,10 +194,12 @@ docs/
 
 ## Try it
 
+This reference architecture targets **EA-Ops 0.4.0**. The installation and CI workflows pin the same framework commit.
+
 ```bash
 git clone https://github.com/vtavakkoli/ea-ops-example.git
 cd ea-ops-example
-python -m pip install "git+https://github.com/vtavakkoli/ea-ops.git"
+python -m pip install "git+https://github.com/vtavakkoli/ea-ops.git@64a5cebf0d4ff98a31cf14d3053db00f16dab4e5"
 eaops validate .
 eaops summary .
 eaops impact . --id app.case-management

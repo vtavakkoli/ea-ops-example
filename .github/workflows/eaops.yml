@@ -25,12 +25,15 @@ jobs:
           fetch-depth: 0
 
       - name: EA-Ops architecture gate
-        uses: vtavakkoli/ea-ops@f6a598b48a06b47940438540e83a4ebe6a622546 # IEEE revision candidate: indexed report and typed impact
+        uses: vtavakkoli/ea-ops@64a5cebf0d4ff98a31cf14d3053db00f16dab4e5 # EA-Ops 0.4.0
         with:
           root: .
 
       - name: Install EA-Ops CLI for reports
-        run: python -m pip install "git+https://github.com/vtavakkoli/ea-ops.git@f6a598b48a06b47940438540e83a4ebe6a622546"
+        run: python -m pip install "git+https://github.com/vtavakkoli/ea-ops.git@64a5cebf0d4ff98a31cf14d3053db00f16dab4e5"
+
+      - name: Verify EA-Ops version
+        run: python -c "from importlib.metadata import version; import eaops; assert version('ea-ops') == eaops.__version__ == '0.4.0'"
 
       - name: Architecture summary
         run: |
