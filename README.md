@@ -203,7 +203,7 @@ This reference architecture targets **EA-Ops 0.4.0**. The installation and CI wo
 ```bash
 git clone https://github.com/vtavakkoli/ea-ops-example.git
 cd ea-ops-example
-python -m pip install "git+https://github.com/vtavakkoli/ea-ops.git@88b8462bac46a6eb989e64acbd114b514dcbf8e9"
+python -m pip install "git+https://github.com/vtavakkoli/ea-ops.git@5249582681c5686f14acec36669387d13147542b"
 eaops validate .
 eaops summary .
 eaops impact . --id app.case-management

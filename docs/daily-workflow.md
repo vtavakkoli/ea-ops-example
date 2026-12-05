@@ -9,7 +9,7 @@ python -m venv .venv
 # macOS / Linux:
 source .venv/bin/activate
 # Windows PowerShell instead: .venv\Scripts\Activate.ps1
-python -m pip install "git+https://github.com/vtavakkoli/ea-ops.git@88b8462bac46a6eb989e64acbd114b514dcbf8e9"
+python -m pip install "git+https://github.com/vtavakkoli/ea-ops.git@5249582681c5686f14acec36669387d13147542b"
 eaops validate .
 eaops build . -o site
 eaops tools . -o site/tools.html
