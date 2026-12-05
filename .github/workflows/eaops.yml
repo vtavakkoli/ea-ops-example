@@ -25,12 +25,12 @@ jobs:
           fetch-depth: 0
 
       - name: EA-Ops architecture gate
-        uses: vtavakkoli/ea-ops@d1e26ffc4370c5a2f34e67e1eb8dadc543eb02cc # EA-Ops 0.4.0
+        uses: vtavakkoli/ea-ops@88b8462bac46a6eb989e64acbd114b514dcbf8e9 # EA-Ops 0.4.0
         with:
           root: .
 
       - name: Install EA-Ops CLI for reports
-        run: python -m pip install "git+https://github.com/vtavakkoli/ea-ops.git@d1e26ffc4370c5a2f34e67e1eb8dadc543eb02cc"
+        run: python -m pip install "git+https://github.com/vtavakkoli/ea-ops.git@88b8462bac46a6eb989e64acbd114b514dcbf8e9"
 
       - name: Verify EA-Ops version
         run: python -c "from importlib.metadata import version; import eaops; assert version('ea-ops') == eaops.__version__ == '0.4.0'"
@@ -46,6 +46,7 @@ jobs:
         run: |
           eaops report . -o architecture-report.md
           eaops build . -o site
+          eaops tools . -o site/tools.html
 
       - name: Publish report in workflow summary
         run: |
@@ -71,10 +72,11 @@ jobs:
         run: |
           mkdir -p docs
           cp site/index.html docs/index.html
+          cp site/tools.html docs/tools.html
           cp architecture-report.md docs/architecture-report.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/index.html docs/architecture-report.md
+          git add docs/index.html docs/tools.html docs/architecture-report.md
           if git diff --cached --quiet; then
             echo "Published portal snapshot is already current."
           else

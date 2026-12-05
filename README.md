@@ -192,6 +192,10 @@ docs/
   eaops.yml
 ```
 
+## Data conversion and reports
+
+Use the [local-first architecture tools](https://vtavakkoli.github.io/ea-ops-example/tools.html) to convert Open Exchange XML or CSV inventories into EA-Ops ZIP repositories and inspect validation-preview reports. Research JSON reports can also be opened locally. No architecture data is sent to a server.
+
 ## Try it
 
 This reference architecture targets **EA-Ops 0.4.0**. The installation and CI workflows pin the same framework commit.
@@ -199,7 +203,7 @@ This reference architecture targets **EA-Ops 0.4.0**. The installation and CI wo
 ```bash
 git clone https://github.com/vtavakkoli/ea-ops-example.git
 cd ea-ops-example
-python -m pip install "git+https://github.com/vtavakkoli/ea-ops.git@d1e26ffc4370c5a2f34e67e1eb8dadc543eb02cc"
+python -m pip install "git+https://github.com/vtavakkoli/ea-ops.git@88b8462bac46a6eb989e64acbd114b514dcbf8e9"
 eaops validate .
 eaops summary .
 eaops impact . --id app.case-management

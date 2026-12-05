@@ -30,7 +30,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: vtavakkoli/ea-ops
-          ref: d1e26ffc4370c5a2f34e67e1eb8dadc543eb02cc # EA-Ops 0.4.0
+          ref: 88b8462bac46a6eb989e64acbd114b514dcbf8e9 # EA-Ops 0.4.0
           path: _eaops
 
       - uses: actions/setup-python@v5
